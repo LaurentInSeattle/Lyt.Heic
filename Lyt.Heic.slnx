@@ -1,4 +1,11 @@
 <Solution>
-  <Project Path="Heic.Decoder/Heic.Decoder.csproj" Id="b6bec98d-2c20-4081-a781-02624bf039db" />
-  <Project Path="IsoBmff/IsoBmff.csproj" Id="5f9105b5-05cc-43e3-a5b7-e230a62ff2a5" />
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Heic.Decoder/Heic.Decoder.csproj" Id="b6bec98d-2c20-4081-a781-02624bf039db">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="IsoBmff/IsoBmff.csproj" Id="5f9105b5-05cc-43e3-a5b7-e230a62ff2a5">
+    <Platform Project="x64" />
+  </Project>
 </Solution>
