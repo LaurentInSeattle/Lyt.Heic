@@ -22,8 +22,8 @@ namespace Openize.Heic.Decoder
         {
             throw new NotImplementedException("Prediction units are not met in static image cases.");
 
-            var sps = header.pps.sps;
-            var picture = header.parentPicture;
+            //var sps = header.pps.sps;
+            //var picture = header.parentPicture;
             /*
             if (picture.cu_skip_flag[x0, y0])
             {

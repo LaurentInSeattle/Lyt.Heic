@@ -21,7 +21,7 @@ namespace Openize.Heic.Decoder
 
         public ulong EndPosition => StartPosition + (ulong)Size*8;
 
-        public string ToString => $"NAL Unit {NalHeader.type}";
+        // public string ToString => $"NAL Unit {NalHeader.type}";
 
         public NalUnit(BitStreamWithNalSupport stream, ulong startPosition, int size)
         {

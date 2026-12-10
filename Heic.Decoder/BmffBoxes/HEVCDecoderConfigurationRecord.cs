@@ -39,7 +39,7 @@ namespace Openize.Heic.Decoder
         private bool[] array_completeness;
         private List<NalUnit> nalUnits;
 
-        public string ToString() => $"HEVCDecoderConfiguration; completeness: " + String.Join(" ", array_completeness);
+        //public string ToString() => $"HEVCDecoderConfiguration; completeness: " + String.Join(" ", array_completeness);
 
         public ObservableCollection<NalUnit> Children { get; set; }
 

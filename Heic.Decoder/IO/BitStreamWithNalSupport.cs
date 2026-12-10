@@ -249,7 +249,7 @@ namespace Openize.Heic.Decoder.IO
                 state.BitIndex = 0;
 
                 if (stream.CanRead && stream.Position < stream.Length)
-                    stream.Read(state.Buffer, 0, state.Buffer.Length);
+                    stream.ReadExactly(state.Buffer);
                 else
                     state.BufferPosition = -1;
             }
